@@ -1,0 +1,78 @@
+
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(45deg, black, white);
+    font-size: 30px
+}
+.login{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 25px;
+
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;  
+    width: 300px;
+    height: 350px;  
+    background-color: black;
+
+    opacity: 0.9;
+
+}
+input{
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 80%;
+}
+input:hover{
+    transform: scale(1.02);
+}
+#butao{
+    background-color: #4f46e5;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+#butao:hover{
+    background-color: #312e81;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+.esqueceu{
+    color: blue;
+    text-decoration: none;
+    font-size: 15px;
+    margin: 4px;
+}
+.esqueceu:hover{
+    text-decoration: underline;
+}
+.cadastro{
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #fff;
+}
+.cadastro a{
+    color: #6c63ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.cadastro a:hover{
+    text-decoration: underline;
+}
+
+
